@@ -1,0 +1,5 @@
+.vscode
+day_trp_plan_agent/__pycache__
+day_trp_plan_agent/agent/__pycache__
+day_trp_plan_agent/.env
+day_trp_plan_agent/mcp
