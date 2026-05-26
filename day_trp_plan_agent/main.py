@@ -30,7 +30,7 @@ async def main():
             },
             "baiduSearch": {
             "command": "python", 
-            "args": [r"D:\LLM\Agent\一日游规划agent\day_trp_plan_agent\mcp\baidu_search\baidu_news_mcp.py"], 
+            "args": [r"mcp\baidu_search\baidu_news_mcp.py"], 
             "transport": "stdio"
         }
         }
@@ -45,7 +45,7 @@ async def main():
         system_prompt=TRAVEL_PLANNER_PROMPT
         )
     
-    response = await agent.ainvoke({"messages": "使用 搜索工具搜索 小米汽车，帮我总结新闻内容"})
+    response = await agent.ainvoke({"messages": "帮我用高德地图MCP查询一下 沈阳到 北京的 距离，并且帮我用12306 MCP查询一下 沈阳到 北京的 火车票信息"})
     pprint(response)
 
 if __name__ == "__main__":

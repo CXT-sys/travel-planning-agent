@@ -3,3 +3,5 @@ day_trp_plan_agent/__pycache__
 day_trp_plan_agent/agent/__pycache__
 day_trp_plan_agent/.env
 day_trp_plan_agent/mcp
+day_trp_plan_agent/backend/app/__pycache__
+day_trp_plan_agent/frontend/node_modules

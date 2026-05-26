@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"d:\\\\LLM\\\\Agent\\\\旅行规划agent\\\\day_trp_plan_agent\\\\mcp\\\\*.py\" 2>nul)",
+      "Bash(dir /b /a-d \"d:\\\\LLM\\\\Agent\\\\旅行规划agent\\\\day_trp_plan_agent\\\\mcp\\\\baidu_search\\\\\" 2>nul)"
+    ],
+    "additionalDirectories": [
+      "d:\\LLM\\Agent\\旅行规划agent"
+    ]
+  }
+}
